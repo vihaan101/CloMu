@@ -1,0 +1,735 @@
+{
+  "breast": {
+    "dataset": "breast",
+    "mutation_count": 406,
+    "top_fitness": [
+      {
+        "mutation": "TP53",
+        "fitness_score": 0.012573892250657082
+      },
+      {
+        "mutation": "CDH1",
+        "fitness_score": 0.01036502793431282
+      },
+      {
+        "mutation": "PIK3CA",
+        "fitness_score": 0.009485410526394844
+      },
+      {
+        "mutation": "GATA3",
+        "fitness_score": 0.007769741117954254
+      },
+      {
+        "mutation": "MAP3K1",
+        "fitness_score": 0.006582037545740604
+      },
+      {
+        "mutation": "KMT2C",
+        "fitness_score": 0.004399252124130726
+      },
+      {
+        "mutation": "ESR1",
+        "fitness_score": 0.0042898510582745075
+      },
+      {
+        "mutation": "ARID1A",
+        "fitness_score": 0.0038377835880964994
+      },
+      {
+        "mutation": "NCOR1",
+        "fitness_score": 0.0033052125945687294
+      },
+      {
+        "mutation": "CBFB",
+        "fitness_score": 0.003170954529196024
+      },
+      {
+        "mutation": "PTEN",
+        "fitness_score": 0.003151082433760166
+      },
+      {
+        "mutation": "MAP2K4",
+        "fitness_score": 0.0030627355445176363
+      },
+      {
+        "mutation": "TBX3",
+        "fitness_score": 0.0030555028934031725
+      },
+      {
+        "mutation": "FOXA1",
+        "fitness_score": 0.0029558863025158644
+      },
+      {
+        "mutation": "KMT2D",
+        "fitness_score": 0.002820993773639202
+      }
+    ],
+    "lowest_fitness": [
+      {
+        "mutation": "TSC2",
+        "fitness_score": 0.00234362855553627
+      },
+      {
+        "mutation": "RAD51B",
+        "fitness_score": 0.0023439950309693813
+      },
+      {
+        "mutation": "ALOX12B",
+        "fitness_score": 0.0023441878147423267
+      },
+      {
+        "mutation": "SH2B3",
+        "fitness_score": 0.002344224601984024
+      },
+      {
+        "mutation": "TMPRSS2",
+        "fitness_score": 0.002344241365790367
+      },
+      {
+        "mutation": "DNMT3A",
+        "fitness_score": 0.002344346372410655
+      },
+      {
+        "mutation": "PRKD1",
+        "fitness_score": 0.0023443512618541718
+      },
+      {
+        "mutation": "UPF1",
+        "fitness_score": 0.0023443722166121006
+      },
+      {
+        "mutation": "HIST1H3E",
+        "fitness_score": 0.0023445668630301952
+      },
+      {
+        "mutation": "GATA2",
+        "fitness_score": 0.002344573847949505
+      }
+    ],
+    "relative_top_sources_by_positive_outgoing_sum": [
+      {
+        "source": "TP53",
+        "target": "PTPRD",
+        "score": 0.8105552196502686,
+        "outgoing_sum": 186.55621337890625
+      },
+      {
+        "source": "CDH1",
+        "target": "PTPRD",
+        "score": 0.30659568309783936,
+        "outgoing_sum": 52.81571960449219
+      },
+      {
+        "source": "PIK3CA",
+        "target": "PTPRD",
+        "score": 0.2573496401309967,
+        "outgoing_sum": 44.072059631347656
+      },
+      {
+        "source": "GATA3",
+        "target": "PTPRD",
+        "score": 0.18070171773433685,
+        "outgoing_sum": 32.6527214050293
+      },
+      {
+        "source": "MAP3K1",
+        "target": "PTPRD",
+        "score": 0.12625403702259064,
+        "outgoing_sum": 23.163265228271484
+      },
+      {
+        "source": "KMT2C",
+        "target": "PTPRD",
+        "score": 0.04384206607937813,
+        "outgoing_sum": 8.277587890625
+      },
+      {
+        "source": "ESR1",
+        "target": "ALK",
+        "score": 0.040585607290267944,
+        "outgoing_sum": 7.7083868980407715
+      },
+      {
+        "source": "ARID1A",
+        "target": "ALK",
+        "score": 0.02772161178290844,
+        "outgoing_sum": 5.329318046569824
+      },
+      {
+        "source": "NCOR1",
+        "target": "ALK",
+        "score": 0.013871337287127972,
+        "outgoing_sum": 2.6052796840667725
+      },
+      {
+        "source": "PTEN",
+        "target": "ALK",
+        "score": 0.010715564712882042,
+        "outgoing_sum": 2.1019515991210938
+      }
+    ],
+    "absolute_top_sources_by_positive_outgoing_sum": [
+      {
+        "source": "TP53",
+        "target": "PTPRD",
+        "score": 5.6397504806518555,
+        "outgoing_sum": 2131.31201171875
+      },
+      {
+        "source": "CDH1",
+        "target": "PTPRD",
+        "score": 4.942605495452881,
+        "outgoing_sum": 1923.5224609375
+      },
+      {
+        "source": "PIK3CA",
+        "target": "PTPRD",
+        "score": 4.8046770095825195,
+        "outgoing_sum": 1878.7041015625
+      },
+      {
+        "source": "GATA3",
+        "target": "PTPRD",
+        "score": 4.528511047363281,
+        "outgoing_sum": 1786.9267578125
+      },
+      {
+        "source": "MAP3K1",
+        "target": "PTPRD",
+        "score": 4.308170795440674,
+        "outgoing_sum": 1710.5390625
+      },
+      {
+        "source": "KMT2C",
+        "target": "PTPRD",
+        "score": 3.8228492736816406,
+        "outgoing_sum": 1532.832763671875
+      },
+      {
+        "source": "ESR1",
+        "target": "PTPRD",
+        "score": 3.794374465942383,
+        "outgoing_sum": 1522.1265869140625
+      },
+      {
+        "source": "ARID1A",
+        "target": "PTPRD",
+        "score": 3.670095443725586,
+        "outgoing_sum": 1474.671875
+      },
+      {
+        "source": "NCOR1",
+        "target": "PTPRD",
+        "score": 3.506545066833496,
+        "outgoing_sum": 1411.500244140625
+      },
+      {
+        "source": "PTEN",
+        "target": "PTPRD",
+        "score": 3.4556403160095215,
+        "outgoing_sum": 1391.6712646484375
+      }
+    ],
+    "relative_top_edges": [
+      {
+        "source": "TP53",
+        "target": "PTPRD",
+        "score": 0.8105552196502686
+      },
+      {
+        "source": "TP53",
+        "target": "KMT2D",
+        "score": 0.786601185798645
+      },
+      {
+        "source": "TP53",
+        "target": "ALK",
+        "score": 0.6816516518592834
+      },
+      {
+        "source": "TP53",
+        "target": "FLT4",
+        "score": 0.6394316554069519
+      },
+      {
+        "source": "TP53",
+        "target": "BCOR",
+        "score": 0.6016374230384827
+      },
+      {
+        "source": "TP53",
+        "target": "PPP4R2",
+        "score": 0.5745408535003662
+      },
+      {
+        "source": "TP53",
+        "target": "ANKRD11",
+        "score": 0.5476117730140686
+      },
+      {
+        "source": "TP53",
+        "target": "NOTCH4",
+        "score": 0.5327288508415222
+      },
+      {
+        "source": "TP53",
+        "target": "CREBBP",
+        "score": 0.5323086380958557
+      },
+      {
+        "source": "TP53",
+        "target": "KDR",
+        "score": 0.5319880247116089
+      },
+      {
+        "source": "TP53",
+        "target": "ATR",
+        "score": 0.5282626748085022
+      },
+      {
+        "source": "TP53",
+        "target": "FAT1",
+        "score": 0.5144973397254944
+      }
+    ],
+    "absolute_top_edges": [
+      {
+        "source": "TP53",
+        "target": "PTPRD",
+        "score": 5.6397504806518555
+      },
+      {
+        "source": "TP53",
+        "target": "KMT2D",
+        "score": 5.595782279968262
+      },
+      {
+        "source": "TP53",
+        "target": "ALK",
+        "score": 5.502844333648682
+      },
+      {
+        "source": "TP53",
+        "target": "FLT4",
+        "score": 5.465159893035889
+      },
+      {
+        "source": "TP53",
+        "target": "BCOR",
+        "score": 5.425867557525635
+      },
+      {
+        "source": "TP53",
+        "target": "PPP4R2",
+        "score": 5.4034104347229
+      },
+      {
+        "source": "TP53",
+        "target": "ANKRD11",
+        "score": 5.367541790008545
+      },
+      {
+        "source": "TP53",
+        "target": "NOTCH4",
+        "score": 5.3544182777404785
+      },
+      {
+        "source": "TP53",
+        "target": "KDR",
+        "score": 5.353508472442627
+      },
+      {
+        "source": "TP53",
+        "target": "CREBBP",
+        "score": 5.349320411682129
+      },
+      {
+        "source": "TP53",
+        "target": "ATR",
+        "score": 5.342986583709717
+      },
+      {
+        "source": "TP53",
+        "target": "TP63",
+        "score": 5.331164360046387
+      }
+    ],
+    "top_edge_overlap": [
+      "TP53->ALK",
+      "TP53->ANKRD11",
+      "TP53->ATR",
+      "TP53->BCOR",
+      "TP53->CREBBP",
+      "TP53->FLT4",
+      "TP53->KDR",
+      "TP53->KMT2D",
+      "TP53->NOTCH4",
+      "TP53->PPP4R2",
+      "TP53->PTPRD"
+    ]
+  },
+  "aml": {
+    "dataset": "aml",
+    "mutation_count": 22,
+    "top_fitness": [
+      {
+        "mutation": "NPM1",
+        "fitness_score": 0.3387865126132965
+      },
+      {
+        "mutation": "DNMT3A",
+        "fitness_score": 0.18423263728618622
+      },
+      {
+        "mutation": "GATA2",
+        "fitness_score": 0.05464945733547211
+      },
+      {
+        "mutation": "U2AF1",
+        "fitness_score": 0.05207817256450653
+      },
+      {
+        "mutation": "ASXL1",
+        "fitness_score": 0.039412904530763626
+      },
+      {
+        "mutation": "IDH2",
+        "fitness_score": 0.0279107466340065
+      },
+      {
+        "mutation": "NRAS",
+        "fitness_score": 0.02613743580877781
+      },
+      {
+        "mutation": "TP53",
+        "fitness_score": 0.019415680319070816
+      },
+      {
+        "mutation": "ASXL",
+        "fitness_score": 0.019394077360630035
+      },
+      {
+        "mutation": "SFB1",
+        "fitness_score": 0.019388772547245026
+      },
+      {
+        "mutation": "RUNX1",
+        "fitness_score": 0.0193768460303545
+      },
+      {
+        "mutation": "SF3B1",
+        "fitness_score": 0.01936981827020645
+      },
+      {
+        "mutation": "JAK2",
+        "fitness_score": 0.019350161775946617
+      },
+      {
+        "mutation": "KRAS",
+        "fitness_score": 0.01934996247291565
+      },
+      {
+        "mutation": "PTPN11",
+        "fitness_score": 0.0193466953933239
+      }
+    ],
+    "lowest_fitness": [
+      {
+        "mutation": "FLT3",
+        "fitness_score": 0.0058499956503510475
+      },
+      {
+        "mutation": "EZH2",
+        "fitness_score": 0.019308390095829964
+      },
+      {
+        "mutation": "IDH1",
+        "fitness_score": 0.01932079903781414
+      },
+      {
+        "mutation": "SRSF2",
+        "fitness_score": 0.019321219995617867
+      },
+      {
+        "mutation": "FLT3-ITD",
+        "fitness_score": 0.01932358741760254
+      },
+      {
+        "mutation": "WT1",
+        "fitness_score": 0.01933070458471775
+      },
+      {
+        "mutation": "KIT",
+        "fitness_score": 0.01934550143778324
+      },
+      {
+        "mutation": "PTPN11",
+        "fitness_score": 0.0193466953933239
+      },
+      {
+        "mutation": "KRAS",
+        "fitness_score": 0.01934996247291565
+      },
+      {
+        "mutation": "JAK2",
+        "fitness_score": 0.019350161775946617
+      }
+    ],
+    "relative_top_sources_by_positive_outgoing_sum": [
+      {
+        "source": "DNMT3A",
+        "target": "KIT",
+        "score": 0.8880891799926758,
+        "outgoing_sum": 2.420109272003174
+      },
+      {
+        "source": "ASXL1",
+        "target": "SRSF2",
+        "score": 1.5213327407836914,
+        "outgoing_sum": 2.33615779876709
+      },
+      {
+        "source": "NPM1",
+        "target": "KIT",
+        "score": 0.6556689143180847,
+        "outgoing_sum": 2.2883245944976807
+      },
+      {
+        "source": "GATA2",
+        "target": "KIT",
+        "score": 0.10694749653339386,
+        "outgoing_sum": 1.0570992231369019
+      },
+      {
+        "source": "U2AF1",
+        "target": "KIT",
+        "score": 0.0859140083193779,
+        "outgoing_sum": 0.9997218251228333
+      },
+      {
+        "source": "NRAS",
+        "target": "FLT3",
+        "score": 0.49830153584480286,
+        "outgoing_sum": 0.9521917104721069
+      },
+      {
+        "source": "SRSF2",
+        "target": "ASXL1",
+        "score": 0.13232877850532532,
+        "outgoing_sum": 0.858510434627533
+      },
+      {
+        "source": "FLT3-ITD",
+        "target": "ASXL1",
+        "score": 0.1306341588497162,
+        "outgoing_sum": 0.8555287718772888
+      },
+      {
+        "source": "KIT",
+        "target": "ASXL1",
+        "score": 0.1300361305475235,
+        "outgoing_sum": 0.8444164991378784
+      },
+      {
+        "source": "FLT3",
+        "target": "ASXL1",
+        "score": 0.1665530949831009,
+        "outgoing_sum": 0.84184730052948
+      }
+    ],
+    "absolute_top_sources_by_positive_outgoing_sum": [
+      {
+        "source": "NPM1",
+        "target": "PTPN11",
+        "score": 5.368651390075684,
+        "outgoing_sum": 85.19550323486328
+      },
+      {
+        "source": "DNMT3A",
+        "target": "PTPN11",
+        "score": 5.1096906661987305,
+        "outgoing_sum": 77.99180603027344
+      },
+      {
+        "source": "GATA2",
+        "target": "PTPN11",
+        "score": 3.853807210922241,
+        "outgoing_sum": 51.92548370361328
+      },
+      {
+        "source": "U2AF1",
+        "target": "PTPN11",
+        "score": 3.8038907051086426,
+        "outgoing_sum": 50.87554168701172
+      },
+      {
+        "source": "IDH2",
+        "target": "PTPN11",
+        "score": 3.1663222312927246,
+        "outgoing_sum": 37.536991119384766
+      },
+      {
+        "source": "ASXL1",
+        "target": "SRSF2",
+        "score": 4.739322662353516,
+        "outgoing_sum": 33.39189147949219
+      },
+      {
+        "source": "NRAS",
+        "target": "PTPN11",
+        "score": 2.797978401184082,
+        "outgoing_sum": 31.124448776245117
+      },
+      {
+        "source": "SF3B1",
+        "target": "PTPN11",
+        "score": 2.7974905967712402,
+        "outgoing_sum": 30.334163665771484
+      },
+      {
+        "source": "JAK2",
+        "target": "PTPN11",
+        "score": 2.8016748428344727,
+        "outgoing_sum": 29.875747680664062
+      },
+      {
+        "source": "TP53",
+        "target": "PTPN11",
+        "score": 2.802842140197754,
+        "outgoing_sum": 29.84587860107422
+      }
+    ],
+    "relative_top_edges": [
+      {
+        "source": "ASXL1",
+        "target": "SRSF2",
+        "score": 1.5213327407836914
+      },
+      {
+        "source": "DNMT3A",
+        "target": "KIT",
+        "score": 0.8880891799926758
+      },
+      {
+        "source": "ASXL1",
+        "target": "NRAS",
+        "score": 0.8148250579833984
+      },
+      {
+        "source": "NPM1",
+        "target": "KIT",
+        "score": 0.6556689143180847
+      },
+      {
+        "source": "NPM1",
+        "target": "FLT3",
+        "score": 0.590248703956604
+      },
+      {
+        "source": "NPM1",
+        "target": "FLT3-ITD",
+        "score": 0.5369616150856018
+      },
+      {
+        "source": "NPM1",
+        "target": "NRAS",
+        "score": 0.5054453611373901
+      },
+      {
+        "source": "NRAS",
+        "target": "FLT3",
+        "score": 0.49830153584480286
+      },
+      {
+        "source": "NRAS",
+        "target": "FLT3-ITD",
+        "score": 0.45389020442962646
+      },
+      {
+        "source": "FLT3",
+        "target": "ASXL1",
+        "score": 0.1665530949831009
+      },
+      {
+        "source": "IDH1",
+        "target": "ASXL1",
+        "score": 0.1329258531332016
+      },
+      {
+        "source": "SRSF2",
+        "target": "ASXL1",
+        "score": 0.13232877850532532
+      }
+    ],
+    "absolute_top_edges": [
+      {
+        "source": "NPM1",
+        "target": "PTPN11",
+        "score": 5.368651390075684
+      },
+      {
+        "source": "NPM1",
+        "target": "FLT3",
+        "score": 5.364772796630859
+      },
+      {
+        "source": "DNMT3A",
+        "target": "PTPN11",
+        "score": 5.1096906661987305
+      },
+      {
+        "source": "NPM1",
+        "target": "SRSF2",
+        "score": 4.902683258056641
+      },
+      {
+        "source": "NPM1",
+        "target": "KIT",
+        "score": 4.877638339996338
+      },
+      {
+        "source": "ASXL1",
+        "target": "SRSF2",
+        "score": 4.739322662353516
+      },
+      {
+        "source": "NPM1",
+        "target": "NRAS",
+        "score": 4.704380512237549
+      },
+      {
+        "source": "NPM1",
+        "target": "FLT3-ITD",
+        "score": 4.651607513427734
+      },
+      {
+        "source": "DNMT3A",
+        "target": "SRSF2",
+        "score": 4.649144649505615
+      },
+      {
+        "source": "DNMT3A",
+        "target": "KIT",
+        "score": 4.500887870788574
+      },
+      {
+        "source": "DNMT3A",
+        "target": "FLT3",
+        "score": 4.171943664550781
+      },
+      {
+        "source": "NPM1",
+        "target": "KRAS",
+        "score": 4.118732929229736
+      }
+    ],
+    "top_edge_overlap": [
+      "ASXL1->SRSF2",
+      "DNMT3A->KIT",
+      "NPM1->FLT3",
+      "NPM1->FLT3-ITD",
+      "NPM1->KIT",
+      "NPM1->NRAS"
+    ]
+  }
+}
